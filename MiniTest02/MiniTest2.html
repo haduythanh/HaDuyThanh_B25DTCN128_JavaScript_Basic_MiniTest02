@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let numbers = [100, 200, 300, 400];
+      let sum = 0;
+
+      console.log("Vòng For of: ");
+      for (let value of numbers) {
+        console.log(value);
+      }
+
+      console.log("Vòng For in: ");
+      for (let number in numbers) {
+        console.log(number);
+      }
+
+      for (let i = 0; i < numbers.length; i++) {
+        if (i % 2 === 0) {
+          sum += numbers[i];
+        }
+      }
+      console.log("Tổng các số chẵn ở mảng là:", sum);
+    </script>
+  </body>
+</html>
